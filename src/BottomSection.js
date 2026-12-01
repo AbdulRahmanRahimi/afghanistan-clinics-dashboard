@@ -88,8 +88,7 @@ export default function BottomSection() {
       >
         <div className="col text-center">
           <p className="mt-3" style={{ fontSize: "14px", opacity: "0.9" }}>
-            @ORG Afghanistan © {new Date().getFullYear()} | Contact:
-            info@......org
+            Afghanistan Clinics Dashboard © {new Date().getFullYear()} | Built by Abdul Rahman Rahimi
           </p>
         </div>
       </div>
