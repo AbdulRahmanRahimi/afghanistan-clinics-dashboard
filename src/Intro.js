@@ -8,8 +8,8 @@ export default function Intro() {
 
       {/* Paragraph text below */}
       <p className="text-muted fs-7 lh-lg">
-        @ORG Afghanistan supports clinics across all provinces and districts,
-        helping deliver healthcare and essential services to communities.
+        Explore health clinics across all provinces and districts of Afghanistan,
+        which deliver healthcare and essential services to communities.
       </p>
     </div>
   );
