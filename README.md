@@ -4,6 +4,8 @@ An interactive web GIS dashboard for exploring health clinics across Afghanistan
 
 **Live demo:** https://clinics-gilt.vercel.app
 
+![Afghanistan Clinics Dashboard screenshot](docs/screenshot.jpg)
+
 ## Features
 
 - **Clinic map** with marker clustering; facility labels appear from zoom level 8
